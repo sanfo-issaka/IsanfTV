@@ -1,0 +1,22 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b1/CNN.svg" group-title="News",CNN International
+http://example.com/cnn/index.m3u8
+#EXTINF:-1 tvg-id="BBC.uk" tvg-name="BBC One" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/41/BBC_Logo_2021.svg" group-title="News",BBC One
+http://example.com/bbc1/index.m3u8
+#EXTINF:-1 tvg-id="FRANCE24.fr" tvg-name="France 24" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/2/24/France_24_logo.svg" group-title="News" tvg-language="French",France 24
+http://example.com/france24/index.m3u8
+#EXTINF:-1 tvg-name="Sport 1" group-title="Sports",Sport 1
+http://example.com/sport1/index.m3u8
+#EXTINF:-1 tvg-name="Sport 2" group-title="Sports",Sport 2
+http://example.com/sport2/index.m3u8
+#EXTINF:-1 tvg-name="Movie Channel" group-title="Movies",Movie Channel
+#EXTVLCOPT:http-user-agent=IsanfTV/1.0
+http://example.com/movies/index.m3u8
+#EXTINF:-1 tvg-name="Music TV" group-title="Music",Music TV
+http://example.com/music/index.m3u8
+#EXTINF:-1 tvg-name="Kids Channel" group-title="Kids",Kids Channel
+http://example.com/kids/index.m3u8
+#EXTINF:-1 tvg-name="Documentary" group-title="Documentary",Documentary
+http://example.com/docs/index.m3u8
+#EXTINF:-1 tvg-name="Local News" group-title="News",Local News
+http://example.com/local/index.m3u8

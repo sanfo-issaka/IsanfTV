@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+  <channel id="CNN.us">
+    <display-name>CNN</display-name>
+  </channel>
+  <channel id="BBC.uk">
+    <display-name>BBC One</display-name>
+  </channel>
+  <channel id="FRANCE24.fr">
+    <display-name>France 24</display-name>
+  </channel>
+  <programme start="20240101060000 +0000" stop="20240101080000 +0000" channel="CNN.us">
+    <title lang="en">CNN Newsroom</title>
+    <desc>Live news coverage from around the world.</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20240101080000 +0000" stop="20240101100000 +0000" channel="CNN.us">
+    <title lang="en">New Day</title>
+    <desc>Morning news and analysis.</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20240101100000 +0000" stop="20240101120000 +0000" channel="CNN.us">
+    <title lang="en">At This Hour</title>
+    <category>News</category>
+  </programme>
+  <programme start="20240101060000 +0000" stop="20240101070000 +0000" channel="BBC.uk">
+    <title lang="en">Breakfast</title>
+    <desc>Morning news and entertainment.</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20240101070000 +0000" stop="20240101090000 +0000" channel="BBC.uk">
+    <title lang="en">Morning Live</title>
+    <category>Entertainment</category>
+  </programme>
+  <programme start="20240101060000 +0000" stop="20240101070000 +0000" channel="FRANCE24.fr">
+    <title lang="fr">Le Journal</title>
+    <desc>Les informations du matin.</desc>
+    <category>Actualites</category>
+  </programme>
+  <programme start="20240101070000 +0000" stop="20240101080000 +0000" channel="FRANCE24.fr">
+    <title lang="fr">Reporters</title>
+    <category>Reportage</category>
+  </programme>
+</tv>
